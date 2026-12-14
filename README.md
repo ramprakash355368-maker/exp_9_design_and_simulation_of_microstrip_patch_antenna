@@ -76,15 +76,15 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 | Parameter | Value |
 |---|---|
-| Resonant frequency, f_r | ______ GHz |
-| Dielectric constant, ε_r | ______ (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
-| Substrate height, h | ______ mm |
-| Patch width, W | ______ mm |
-| Patch length, L | ______ mm |
-| Ground plane dimensions, L_g × W_g | ______ mm |
+| Resonant frequency, f_r | 2.45 GHz |
+| Dielectric constant, ε_r | 4.4 (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
+| Substrate height, h | Fr-4 Epoxy mm |
+| Patch width, W | 37.26 mm |
+| Patch length, L | 28.83 mm |
+| Ground plane dimensions, L_g × W_g | 47.31 x 37.32 mm |
 | Feed type | Microstrip inset feed / Coaxial probe feed |
-| Feed line width (50 Ω) | ______ mm |
-| Feed point / inset depth | ______ mm |
+| Feed line width (50 Ω) | ≈ 3 mm |
+| Feed point / inset depth | ≈ 8-10 mm |
 
 ---
 
@@ -119,25 +119,14 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 ---
 
 ## Observations
-
-*(Include your own table / plots relevant to the experiment.)*
-
+<img width="960" height="768" alt="image" src="https://github.com/user-attachments/assets/7132ab61-a3c5-4984-9896-eb47d853e9f6" />
 
 
-### Graphs
+<img width="847" height="699" alt="image" src="https://github.com/user-attachments/assets/d6f74776-4ad6-4642-b1ce-3674a4ed8a69" />
 
 
-* S11 vs frequency
-*(Include your own graph)*
-
-* VSWR vs frequency
-*(Include your own graph)*
-
-* 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
 
 
----
 
 ## Precautions
 
@@ -149,16 +138,14 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Result
 
-Resonant Frequency = GHz  
+Resonant Frequency = 2.448 GHz  
 
-Return loss = dB
+Return loss = -28.62dB
 
-VSWR = 
+VSWR = 1.07
 
-Gain = 
+Gain = 6.45 dBi
 
 
 ## Conclusion
-
-A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
-
+<img width="853" height="212" alt="image" src="https://github.com/user-attachments/assets/077525aa-2207-475e-8bb2-66a824732063" />
